@@ -15,9 +15,11 @@
 
 
 # other somes ----
-
+from functools import wraps   # you can't given any other name for on the place of wraps.
 def decorators_func(arg_func):
+    @wraps(arg_func)
     def wrap_func(*arg,**kwarg):
+     '''this is wrapper func'''
     #  print("awesome")
      return arg_func(*arg,**kwarg)
     return wrap_func
@@ -26,6 +28,7 @@ def decorators_func(arg_func):
 
 @decorators_func
 def oth_func(a,b):
+    '''this is oth func'''
     print("this is oth_func")
     return a+b
     
