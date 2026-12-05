@@ -12,8 +12,7 @@ def decorator(para_func):
         #     o.append(type(e)==int)
         if all(o):
             return para_func(*arg,**kwargs)
-        else:
-            print("invalid credential")
+        return "invalid credential"
     return wrap_func
 @decorator
 def add_func(*args):
