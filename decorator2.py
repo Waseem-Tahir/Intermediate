@@ -33,8 +33,8 @@ def oth_func(a,b):
     
 print(oth_func(4,3))
 oth_func(3,4)
-print(oth_func.__doc__)
-print(oth_func.__name__)
+# print(oth_func.__doc__)
+# print(oth_func.__name__)
 
 
 
